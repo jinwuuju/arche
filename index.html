@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang='ko'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+<title>아르케: 고르면 보이는 철학</title>
+<meta name='description' content='탈레스부터 시작하는 철학 선택 시뮬레이션. 고르는 순간 결과가 눈앞에 펼쳐진다.'>
+<meta name='theme-color' content='#FFB3A0'>
+<meta property='og:type' content='website'>
+<meta property='og:title' content='아르케: 고르면 보이는 철학'>
+<meta property='og:description' content='우물에 빠질까, 이름 없이 살까. 1장 탈레스.'>
+<meta property='og:image' content='https://jinwuuju.github.io/arche/og.png'>
+<meta property='og:url' content='https://jinwuuju.github.io/arche/'>
+<meta name='twitter:card' content='summary_large_image'>
+<link rel='icon' href='icon.svg' type='image/svg+xml'>
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700&amp;family=Hahmlet:wght@600;700;800;900&amp;display=swap'>
+<link rel='stylesheet' href='game.css?v=51831662'>
+</head>
+<body>
+<canvas id='stage' aria-hidden='true'></canvas>
+
+<header id='top'>
+  <button id='map' type='button' aria-label='지도 열기'></button>
+  <span id='clock' aria-hidden='true'></span>
+  <button id='snd' type='button' aria-label='소리 끄기'></button>
+</header>
+
+<h1 id='ask' aria-live='polite'></h1>
+
+<main id='panel'>
+  <button id='pl' class='pick' type='button'></button>
+  <button id='pr' class='pick' type='button'></button>
+  <section id='out' aria-live='polite'>
+    <p id='line'></p>
+    <p id='idea'></p>
+    <div id='acts'></div>
+  </section>
+</main>
+
+<canvas id='veil' aria-hidden='true'></canvas>
+
+<dialog id='sheet' aria-labelledby='sheet-title'>
+  <div id='sheet-band' aria-hidden='true'></div>
+  <div id='sheet-body'></div>
+  <button id='close' type='button'>닫기</button>
+</dialog>
+
+<noscript>자바스크립트를 켜면 게임이 시작됩니다.</noscript>
+
+<script src='game.js?v=8c8b77ac'></script>
+</body>
+</html>
