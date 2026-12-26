@@ -3,52 +3,32 @@
 <head>
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
-<title>아르케: 고르면 보이는 철학</title>
-<meta name='description' content='탈레스부터 시작하는 철학 선택 시뮬레이션. 고르는 순간 결과가 눈앞에 펼쳐진다.'>
-<meta name='theme-color' content='#FFB3A0'>
+<title>떠 있는 땅: 탈레스</title>
+<meta name='description' content='땅은 물에 떠 있다. 누른 자리에 떨어뜨리고, 같은 것 둘을 붙여 물에서 물음까지 간다. 탈레스는 빠뜨리지 말 것.'>
+<meta name='theme-color' content='#FFB067'>
 <meta property='og:type' content='website'>
-<meta property='og:title' content='아르케: 고르면 보이는 철학'>
-<meta property='og:description' content='우물에 빠질까, 이름 없이 살까. 1장 탈레스.'>
+<meta property='og:title' content='떠 있는 땅: 탈레스'>
+<meta property='og:description' content='땅은 물에 떠 있다. 탈레스를 빠뜨리지 말고 물에서 물음까지 가라.'>
 <meta property='og:image' content='https://jinwuuju.github.io/arche/og.png'>
 <meta property='og:url' content='https://jinwuuju.github.io/arche/'>
 <meta name='twitter:card' content='summary_large_image'>
 <link rel='icon' href='icon.svg' type='image/svg+xml'>
 <link rel='preconnect' href='https://fonts.googleapis.com'>
 <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
-<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700&amp;family=Hahmlet:wght@600;700;800;900&amp;display=swap'>
-<link rel='stylesheet' href='game.css?v=0924fd9f'>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Hahmlet:wght@700;900&amp;display=swap'>
+<link rel='stylesheet' href='game.css?v=f285a3dd'>
 </head>
 <body>
-<canvas id='stage' aria-hidden='true'></canvas>
-
-<header id='top'>
-  <button id='map' type='button' aria-label='지도 열기'></button>
-  <span id='clock' aria-hidden='true'></span>
-  <button id='snd' type='button' aria-label='소리 끄기'></button>
-</header>
-
-<h1 id='ask' aria-live='polite'></h1>
-
-<main id='panel'>
-  <button id='pl' class='pick' type='button'></button>
-  <button id='pr' class='pick' type='button'></button>
-  <section id='out' aria-live='polite'>
-    <p id='line'></p>
-    <p id='idea'></p>
-    <div id='acts'></div>
-  </section>
-</main>
-
-<canvas id='veil' aria-hidden='true'></canvas>
-
-<dialog id='sheet' aria-labelledby='sheet-title'>
-  <div id='sheet-band' aria-hidden='true'></div>
-  <div id='sheet-body'></div>
-  <button id='close' type='button'>닫기</button>
-</dialog>
-
+<canvas id='c' role='img' aria-label='물에 떠 있는 땅 위에 탈레스가 서 있다. 누른 자리에 물건이 떨어진다.'></canvas>
+<button id='mute' type='button' aria-label='소리 끄기'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 9v6h4l5 4V5L8 9z'/><path class='on' d='M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11'/><path class='off' d='M16.5 9.5l5 5M21.5 9.5l-5 5'/></svg></button>
+<section id='end' hidden aria-live='polite'>
+  <p id='num'></p><p id='best'></p><p id='far'></p>
+  <blockquote><p id='line'></p><cite id='src'></cite></blockquote>
+  <button id='again' type='button'>다시</button>
+  <button id='read' type='button'>모은 문장 읽기</button>
+</section>
+<dialog id='book' aria-label='모은 문장'><div id='pages'></div><button id='shut' type='button'>닫기</button></dialog>
 <noscript>자바스크립트를 켜면 게임이 시작됩니다.</noscript>
-
-<script src='game.js?v=c3feb644'></script>
+<script src='game.js?v=3016f2b4'></script>
 </body>
 </html>
